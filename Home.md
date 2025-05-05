@@ -27,8 +27,8 @@ It supports the preparation of inputs required by the OGSTM-BFM modeling framewo
    
 8. **[Float](https://github.com/username/repository/tree/main/Float)**  
 
-9. **[IC](https://github.com/username/repository/tree/main/IC)**  
-    
+9. **[IC](https://github.com/inogs/ogstm_preproc/wiki/IC)**  
+   
 
 10. **[Model_INTERFACE_NEMO3_6](https://github.com/username/repository/tree/main/Model_INTERFACE_NEMO3_6)**  
    
