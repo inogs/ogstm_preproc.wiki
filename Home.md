@@ -5,41 +5,40 @@ It supports the preparation of inputs required by the OGSTM-BFM modeling framewo
 
 ### Repository Structure
 
-1. **[ATMOSPHERE/online](https://github.com/username/repository/tree/main/ATMOSPHERE/online)**  
+1. ATMOSPHERE/online
    
 
-2. **[BC](https://github.com/username/repository/tree/main/BC)**  
+2. BC 
     
 
-3. **[Climatologies](https://github.com/username/repository/tree/main/Climatologies)**  
+3.  Climatologies 
     
 
-4. **[DA](https://github.com/username/repository/tree/main/DA)**  
+4. DA
    
 
-5. **[Download](https://github.com/username/repository/tree/main/Download)**  
+5. Download
 
 
-6. **[FLUXES](https://github.com/username/repository/tree/main/FLUXES)**  
+6. FLUXES
     
 
-7. **[FORCINGS](https://github.com/username/repository/tree/main/FORCINGS)**  
+7. FORCINGS
    
-8. **[Float](https://github.com/username/repository/tree/main/Float)**  
+8. Float
 
 9. **[IC](https://github.com/inogs/ogstm_preproc/wiki/IC)**  
    
 
-10. **[Model_INTERFACE_NEMO3_6](https://github.com/username/repository/tree/main/Model_INTERFACE_NEMO3_6)**  
+10. Model_INTERFACE_NEMO3_6
    
 
-11. **[mesh_gen](https://github.com/username/repository/tree/main/mesh_gen)**  
+11. mesh_gen
     
 
-12. **[setupModel](https://github.com/username/repository/tree/main/setupModel)**  
-  
+12. setupModel
 
-13. **[wrkdir_generation](https://github.com/username/repository/tree/main/wrkdir_generation)**  
+13. wrkdir_generation
  
 
 ---
