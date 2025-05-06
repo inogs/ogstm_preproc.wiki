@@ -1,4 +1,4 @@
-### `create_2basins_restarts.py`
+## create_2basins_restarts.py
 
 This script generates initial condition (IC) input files by initializing carbon tracer fields (e.g., `R*l`) with spatially varying vertical profiles over defined sub-basins of the Mediterranean Sea.
 
@@ -26,6 +26,9 @@ python create_2basins_restarts.py -m path/to/maskfile.nc -o path/to/output/RST.2
 This will produce a NetCDF file ready to be used as an initial condition or as a nudging input for the `R3l` variable.
 
 > **Note**: The code includes commented lines for generating `R1l` and `R2l`, which can be activated if needed.
+
+[← Back to IC overview](https://github.com/inogs/ogstm_preproc/wiki/IC)
+
 
 #### Example of output:
 ![CDOM profile example](https://github.com/user-attachments/assets/cd670cef-0200-4916-996d-3afa1798c7b4)
