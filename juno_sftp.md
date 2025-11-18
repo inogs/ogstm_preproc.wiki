@@ -6,3 +6,6 @@ It requires an SSH private key stored in `~/.ssh`, with strict permissions:
 
 ```bash
 chmod 600 ~/.ssh/<private_key>
+
+
+Return to **[Download of ogstm_preproc Wiki](https://github.com/inogs/ogstm_preproc/wiki/Download)**.
