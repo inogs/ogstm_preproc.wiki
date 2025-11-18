@@ -8,4 +8,4 @@ It requires an SSH private key stored in `~/.ssh`, with strict permissions:
 chmod 600 ~/.ssh/<private_key>
 
 
-Return to **[Download of ogstm_preproc Wiki](https://github.com/inogs/ogstm_preproc/wiki/Download)**.
+Return to [Download of ogstm_preproc Wik](https://github.com/inogs/ogstm_preproc/wiki/Download)
