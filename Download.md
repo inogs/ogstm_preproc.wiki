@@ -1,5 +1,3 @@
-## Download 
-
 This section contains the scripts used to download external datasets required by the OGSTM-BFM pre-processing workflow.
 
 ### Available scripts
