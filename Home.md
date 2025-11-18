@@ -17,7 +17,7 @@ It supports the preparation of inputs required by the OGSTM-BFM modeling framewo
 4. DA 
    
 
-5. Download 
+5. **[Download](https://github.com/inogs/ogstm_preproc/wiki/Download)** 
 
 
 6. FLUXES
