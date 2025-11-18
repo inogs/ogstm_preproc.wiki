@@ -14,10 +14,10 @@ It supports the preparation of inputs required by the OGSTM-BFM modeling framewo
 3.  Climatologies 
     
 
-4. DA
+4. DA 
    
 
-5. Download
+5. Download 
 
 
 6. FLUXES
